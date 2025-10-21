@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    font-family: serif;
+    border: 0px black;
+}
+
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-left: 100px;
+  margin-right: 100px;
+}
+
+.logo{
+    background-image: url(BMWLOGO.webp);
+    background-size: cover;
+    height: 50px;
+    width: 50px;
+    margin-top: 10px;
+    margin-bottom:10px ;
+    
+}
+
+.more{
+    margin-right: 600px;
+}
+
+.BIMG{
+    background-image: url(WEBBMW.webp);
+    background-size: cover;
+    height:800px;
+    display: flex;
+    align-items:end;
+    justify-content:left;
+}
+
+.discover{
+    background-color: rgb(78, 78, 249);
+    color: white;
+    padding-left:50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    border-radius: 5%;
+    margin-bottom: 260px;
+    margin-left: 100px;
+}
+
+.fybmw{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    font-weight: 200;
+    color: rgb(53, 53, 53);
+}
+
+.fo{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 50px;
+    margin-top: 100px;
+}
+
+.fnc i{
+    padding-left: 60px;
+}
+
+.fnc button{
+    padding: 10px;
+    margin-left: 20px;
+    margin-top: 5px;
+    background-color: transparent;
+    border: 2px solid black
+}
+
+.booking i{
+    padding-left: 70px;
+}
+
+.booking button{
+    padding: 10px;
+    margin: 5px;
+    background-color: transparent;
+    border: 2px solid black
+}
+
+.build i{
+    padding-left: 60px;
+}
+
+.build button{
+    padding: 8px;
+    padding-right: 2px;
+    background-color: transparent;
+    border: 2px solid black
+}
+
+.H:hover{
+    border: 3px solid black;
+    
+}
+
+.BMW2{
+    background-image: url(WEBBMW2.webp);
+    background-size: cover;
+    height: 600px;
+    display: flex;
+    align-items: center;
+}
+
+.SB{
+    background-color: rgb(78, 78, 249);
+    color: white;
+    padding-left:50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    border-radius: 5%;
+    margin-bottom: 260px;
+    margin-left: 100px;
+}
